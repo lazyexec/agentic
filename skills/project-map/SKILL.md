@@ -7,7 +7,7 @@ description: >-
   repo", "update the map" or "index this project".
 metadata:
   stage: stable
-  origin: lazy
+  origin: agentic
 ---
 
 # project-map

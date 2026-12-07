@@ -1,21 +1,21 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "lazy",
+  "name": "agentic",
   "owner": {
     "name": "lazyexec",
     "url": "https://github.com/lazyexec"
   },
   "metadata": {
-    "description": "lazyexec's agent plugins: lazy (fork of affaan-m/ECC) and ponytail (vendored, unmodified)"
+    "description": "lazyexec's agent plugins: agentic (fork of affaan-m/ECC) and ponytail (vendored, unmodified)"
   },
   "plugins": [
     {
-      "name": "lazy",
+      "name": "agentic",
       "source": "./",
-      "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@lazy from the same marketplace.",
-      "version": "2.2.3-lazy.4",
-      "homepage": "https://github.com/lazyexec/lazy",
-      "repository": "https://github.com/lazyexec/lazy",
+      "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@agentic from the same marketplace.",
+      "version": "2.2.3-agentic.1",
+      "homepage": "https://github.com/lazyexec/agentic",
+      "repository": "https://github.com/lazyexec/agentic",
       "license": "MIT",
       "category": "productivity"
     },

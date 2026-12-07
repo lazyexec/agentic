@@ -1,13 +1,13 @@
 {
-  "name": "lazy",
-  "version": "2.2.3-lazy.4",
-  "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@lazy from the same marketplace.",
+  "name": "agentic",
+  "version": "2.2.3-agentic.1",
+  "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@agentic from the same marketplace.",
   "author": {
     "name": "lazyexec",
     "url": "https://github.com/lazyexec"
   },
-  "homepage": "https://github.com/lazyexec/lazy",
-  "repository": "https://github.com/lazyexec/lazy",
+  "homepage": "https://github.com/lazyexec/agentic",
+  "repository": "https://github.com/lazyexec/agentic",
   "license": "MIT",
   "keywords": [
     "skills",
@@ -27,7 +27,7 @@
     "hooks_enabled": {
       "type": "boolean",
       "title": "Enable ECC hooks",
-      "description": "Run the upstream ECC lifecycle/quality/safety hooks. Off by default: ponytail and the hub's own hooks already cover the basics. Turn on with: claude plugin configure lazy@lazy",
+      "description": "Run the upstream ECC lifecycle/quality/safety hooks. Off by default: ponytail and the hub's own hooks already cover the basics. Turn on with: claude plugin configure agentic@agentic",
       "default": false
     },
     "hook_profile": {

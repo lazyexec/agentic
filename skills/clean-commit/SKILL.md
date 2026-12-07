@@ -6,7 +6,7 @@ description: >-
   commit message, or open a PR, and when the user says "commit this" or "make a PR".
 metadata:
   stage: stable
-  origin: lazy
+  origin: agentic
 ---
 
 # clean-commit

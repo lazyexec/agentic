@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Refresh vendor/ponytail (unmodified copy of DietrichGebert/ponytail, default: latest main).
-# Usage: scripts/lazy-update-ponytail.sh [commit-sha]
+# Usage: scripts/update-ponytail.sh [commit-sha]
 set -euo pipefail
 cd "$(dirname "$0")/.."
 REF="${1:-main}"
@@ -12,7 +12,7 @@ rm -rf vendor/ponytail && mkdir -p vendor
 git -C "$tmp/src" archive --format=tar --prefix=ponytail/ "$SHA" | tar -x -C vendor
 echo "$SHA" > vendor/ponytail.PIN
 
-# vendor/ponytail stays unmodified; the lazy marketplace lists it as its own plugin (ponytail@lazy)
+# vendor/ponytail stays unmodified; the agentic marketplace lists it as its own plugin (ponytail@agentic)
 ver="$(python3 -c 'import json;print(json.load(open("vendor/ponytail/.claude-plugin/plugin.json"))["version"])')"
 python3 - "$ver" <<'PY2'
 import json, sys
@@ -22,4 +22,4 @@ for x in m["plugins"]:
 open(k, "w").write(json.dumps(m, indent=2) + "\n")
 PY2
 
-echo "ponytail -> ${SHA:0:7}. Next: claude plugin validate vendor/ponytail, commit, push, agentic plugin update ponytail@lazy"
+echo "ponytail -> ${SHA:0:7}. Next: claude plugin validate vendor/ponytail, commit, push, agentic plugin update ponytail@agentic"
