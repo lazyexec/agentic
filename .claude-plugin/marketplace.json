@@ -6,16 +6,29 @@
     "url": "https://github.com/lazyexec"
   },
   "metadata": {
-    "description": "lazyexec's agent plugin (trimmed fork of affaan-m/ECC)"
+    "description": "lazyexec's agent plugins: lazy (fork of affaan-m/ECC) and ponytail (vendored, unmodified)"
   },
   "plugins": [
     {
       "name": "lazy",
       "source": "./",
-      "description": "lazyexec's fork of ECC with ponytail built in: all 328 ECC skills, 72 agents, 99 commands, plus ponytail (lazy senior dev mode, always on) and project-map / clean-commit. ECC hooks off by default.",
-      "version": "2.2.3-lazy.3",
+      "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@lazy from the same marketplace.",
+      "version": "2.2.3-lazy.4",
       "homepage": "https://github.com/lazyexec/lazy",
       "repository": "https://github.com/lazyexec/lazy",
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "ponytail",
+      "source": "./vendor/ponytail",
+      "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
+      "version": "5.3.3",
+      "author": {
+        "name": "Dietrich Gebert",
+        "url": "https://github.com/DietrichGebert"
+      },
+      "homepage": "https://github.com/DietrichGebert/ponytail",
       "license": "MIT",
       "category": "productivity"
     }

@@ -1,7 +1,7 @@
 {
   "name": "lazy",
-  "version": "2.2.3-lazy.3",
-  "description": "lazyexec's fork of ECC with ponytail built in: all 328 ECC skills, 72 agents, 99 commands, plus ponytail (lazy senior dev mode, always on) and project-map / clean-commit. ECC hooks off by default.",
+  "version": "2.2.3-lazy.4",
+  "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. ECC hooks off by default. Pair with ponytail@lazy from the same marketplace.",
   "author": {
     "name": "lazyexec",
     "url": "https://github.com/lazyexec"
@@ -35,43 +35,13 @@
       "title": "ECC hook profile",
       "description": "Choose minimal, standard, or strict. Invalid values safely fall back to standard.",
       "default": "standard"
-    },
-    "ledger": {
-      "type": "boolean",
-      "title": "Task board",
-      "description": "After every turn, write this task's row (cost, turns, agent time, tokens, reuse, tests) to ~/.config/ponytail/band/<project>.csv for the board.",
-      "default": true
-    },
-    "webhookUrl": {
-      "type": "string",
-      "title": "Webhook URL",
-      "description": "Optional: an https address that gets this task's row as JSON after every turn (a team board, n8n, a sheet script). Empty: nothing leaves this machine.",
-      "default": ""
-    },
-    "webhookToken": {
-      "type": "string",
-      "title": "Webhook token",
-      "sensitive": true,
-      "description": "Optional: sent to the webhook as a Bearer token. Kept in the system keychain, never in a settings file or a repo."
-    },
-    "sendNames": {
-      "type": "boolean",
-      "title": "Send task names",
-      "default": true,
-      "description": "Send each task's name (its name in the Claude Code sidebar, or its first prompt) to the webhook. Off: the board shows the task without a name."
     }
   },
   "mcpServers": {},
   "skills": [
-    "./skills/",
-    "./vendor/ponytail/skills/"
+    "./skills/"
   ],
   "commands": [
     "./commands/"
-  ],
-  "hooks": [
-    "./hooks/ponytail.json",
-    "./hooks/ponytail-band.json"
-  ],
-  "types": "./hooks/ponytail-band/types.d.ts"
+  ]
 }
