@@ -1,33 +1,34 @@
 {
-  "name": "ecc",
-  "version": "2.2.3",
-  "description": "Harness-native ECC plugin for engineering teams - 72 agents, 328 skills, 99 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
+  "name": "lazy",
+  "version": "2.2.3-lazy.1",
+  "description": "lazyexec's trimmed fork of ECC: stack-focused skills, agents and commands (Flutter/Dart, Android/Kotlin/Java, C/C++, TS/React/Next/Node/Prisma, Python), map-first reading, clean commits. Hooks included but off by default.",
   "author": {
-    "name": "Affaan Mustafa",
-    "url": "https://x.com/affaanmustafa"
+    "name": "lazyexec",
+    "url": "https://github.com/lazyexec"
   },
-  "homepage": "https://ecc.tools",
-  "repository": "https://github.com/affaan-m/ECC",
+  "homepage": "https://github.com/lazyexec/lazy",
+  "repository": "https://github.com/lazyexec/lazy",
   "license": "MIT",
   "keywords": [
-    "claude-code",
-    "agents",
     "skills",
-    "hooks",
-    "rules",
+    "agents",
+    "flutter",
+    "android",
+    "kotlin",
+    "react",
+    "nextjs",
+    "python",
+    "cpp",
     "tdd",
-    "code-review",
     "security",
-    "workflow",
-    "automation",
-    "best-practices"
+    "code-review"
   ],
   "userConfig": {
     "hooks_enabled": {
       "type": "boolean",
       "title": "Enable ECC hooks",
-      "description": "Run ECC's local lifecycle, quality, and safety automation. Disable this to keep skills and commands without local hook automation.",
-      "default": true
+      "description": "Run the upstream ECC lifecycle/quality/safety hooks. Off by default: ponytail and the hub's own hooks already cover the basics. Turn on with: claude plugin configure lazy@lazy",
+      "default": false
     },
     "hook_profile": {
       "type": "string",

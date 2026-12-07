@@ -1,47 +1,23 @@
 {
-  "name": "ecc",
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lazy",
   "owner": {
-    "name": "Affaan Mustafa",
-    "email": "me@affaanmustafa.com"
+    "name": "lazyexec",
+    "url": "https://github.com/lazyexec"
   },
   "metadata": {
-    "description": "Harness-native ECC skills, hooks, rules, MCP conventions, and operator workflows"
+    "description": "lazyexec's agent plugin (trimmed fork of affaan-m/ECC)"
   },
   "plugins": [
     {
-      "name": "ecc",
+      "name": "lazy",
       "source": "./",
-      "description": "Harness-native ECC operator layer - 72 agents, 328 skills, 99 legacy command shims, reusable hooks, rules, selective install profiles, and production-ready workflows for Claude Code, Codex, OpenCode, Cursor, and related agent harnesses",
-      "version": "2.2.3",
-      "author": {
-        "name": "Affaan Mustafa",
-        "email": "me@affaanmustafa.com"
-      },
-      "homepage": "https://ecc.tools",
-      "repository": "https://github.com/affaan-m/ECC",
+      "description": "lazyexec's trimmed fork of ECC: stack-focused skills, agents and commands (Flutter/Dart, Android/Kotlin/Java, C/C++, TS/React/Next/Node/Prisma, Python), map-first reading, clean commits. Hooks included but off by default.",
+      "version": "2.2.3-lazy.1",
+      "homepage": "https://github.com/lazyexec/lazy",
+      "repository": "https://github.com/lazyexec/lazy",
       "license": "MIT",
-      "keywords": [
-        "agents",
-        "skills",
-        "hooks",
-        "commands",
-        "tdd",
-        "code-review",
-        "security",
-        "best-practices"
-      ],
-      "category": "workflow",
-      "tags": [
-        "agents",
-        "skills",
-        "hooks",
-        "commands",
-        "tdd",
-        "code-review",
-        "security",
-        "best-practices"
-      ],
-      "strict": false
+      "category": "productivity"
     }
   ]
 }
