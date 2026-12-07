@@ -1,0 +1,6 @@
+{
+  "hooks": {},
+  "modules": [
+    "./ponytail-band/register.tsx"
+  ]
+}

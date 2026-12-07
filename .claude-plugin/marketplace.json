@@ -12,8 +12,8 @@
     {
       "name": "lazy",
       "source": "./",
-      "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. Hooks included but off by default.",
-      "version": "2.2.3-lazy.2",
+      "description": "lazyexec's fork of ECC with ponytail built in: all 328 ECC skills, 72 agents, 99 commands, plus ponytail (lazy senior dev mode, always on) and project-map / clean-commit. ECC hooks off by default.",
+      "version": "2.2.3-lazy.3",
       "homepage": "https://github.com/lazyexec/lazy",
       "repository": "https://github.com/lazyexec/lazy",
       "license": "MIT",
