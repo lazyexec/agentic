@@ -1,27 +1,23 @@
 # lazy
 
-A trimmed, opinionated fork of [ECC](https://github.com/affaan-m/ECC) by Affaan Mustafa (MIT),
-built as a Claude Code plugin.
+A fork of [ECC](https://github.com/affaan-m/ECC) by Affaan Mustafa (MIT), packaged as a
+Claude Code plugin. Everything from ECC is kept: 328 skills, 72 agents, 99 commands, hooks, rules and
+docs. On top of that:
 
-ECC ships 328 skills, 72 agents and 99 commands for every language and industry. **lazy**
-keeps what one stack needs and adds a few house rules:
+- **Renamed** to `lazy` (plugin and marketplace), so skills are `lazy:<name>` and commands `/lazy:<name>`.
+- **Hooks off by default** (`hooks_enabled: false`). Turn them on with `claude plugin configure lazy@lazy`.
+- **Two added skills:** `project-map` (keeps a map-first repo index in AGENTS.md) and
+  `clean-commit` (commit and PR hygiene, no AI attribution).
 
-| | Kept from ECC | Added here |
-|---|---|---|
-| Skills | 68: Flutter/Dart, Android/Kotlin/Java, C/C++, TS/React/Next/Vite/Node, Prisma/Postgres/Redis, Python, Docker, plus general engineering (TDD, security, review, planning, git, docs, a11y, agent engineering) | `project-map` (map-first repo index), `clean-commit` (commit/PR hygiene) |
-| Agents | 34 reviewers, build-error resolvers and planners for those languages | n/a |
-| Commands | 28 (`/lazy:flutter-build`, `/lazy:kotlin-review`, `/lazy:pm2`, ...) | n/a |
-| Hooks | All of ECC's, **off by default** (`hooks_enabled: false`) | n/a |
-
-Everything removed is listed in [REMOVED.md](REMOVED.md), with the upstream commit to restore it from.
+Ours (the only files that differ from upstream): `.claude-plugin/plugin.json`,
+`.claude-plugin/marketplace.json`, `VERSION`, `AGENTS.md`, `CLAUDE.md`, `README.md`,
+`skills/project-map/`, `skills/clean-commit/`.
 
 ## Install
 
 ```sh
 claude plugin marketplace add lazyexec/lazy
 claude plugin install lazy@lazy
-# optional: turn on ECC's hooks
-claude plugin configure lazy@lazy
 ```
 
 ## Credit

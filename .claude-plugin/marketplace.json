@@ -12,8 +12,8 @@
     {
       "name": "lazy",
       "source": "./",
-      "description": "lazyexec's trimmed fork of ECC: stack-focused skills, agents and commands (Flutter/Dart, Android/Kotlin/Java, C/C++, TS/React/Next/Node/Prisma, Python), map-first reading, clean commits. Hooks included but off by default.",
-      "version": "2.2.3-lazy.1",
+      "description": "lazyexec's fork of ECC: all 328 skills, 72 agents and 99 commands kept, plus project-map and clean-commit. Hooks included but off by default.",
+      "version": "2.2.3-lazy.2",
       "homepage": "https://github.com/lazyexec/lazy",
       "repository": "https://github.com/lazyexec/lazy",
       "license": "MIT",

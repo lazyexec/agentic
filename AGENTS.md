@@ -1,8 +1,7 @@
 # lazy
 
-lazyexec's Claude Code plugin: a trimmed fork of [affaan-m/ECC](https://github.com/affaan-m/ECC),
-cut down to one stack plus our own preferences. Installed as `lazy@lazy`; skills are called
-`lazy:<name>`.
+lazyexec's Claude Code plugin: a fork of [affaan-m/ECC](https://github.com/affaan-m/ECC) with everything
+kept, renamed, and our own preferences added. Installed as `lazy@lazy`; skills are called `lazy:<name>`.
 
 ## Map
 
@@ -10,26 +9,25 @@ cut down to one stack plus our own preferences. Installed as `lazy@lazy`; skills
 |---|---|---|
 | `.claude-plugin/plugin.json` | Plugin manifest (name, version, userConfig: `hooks_enabled` off by default) | Renaming, versioning, changing options |
 | `.claude-plugin/marketplace.json` | Makes this repo its own marketplace (`lazy`) | Changing how it installs |
-| `skills/<name>/SKILL.md` | Skills (68 from ECC + ours: `project-map`, `clean-commit`) | Using or editing one skill. Pick by its `description`; don't browse the folder |
-| `agents/<name>.md` | Subagents (34) | Delegating to or editing one |
-| `commands/<name>.md` | Slash commands (28), `/lazy:<name>` | Using or editing one |
-| `rules/<lang>/` | ECC coding rules for our languages (not auto-loaded) | Writing code in that language and you want ECC's conventions |
-| `hooks/hooks.json`, `scripts/` | Upstream ECC hooks + the Node scripts they run (off unless `hooks_enabled`) | Turning hooks on or debugging them |
-| `REMOVED.md` | Ledger of everything dropped from upstream, with how to restore it | A skill/agent/command is referenced but missing. Search by name, don't read it whole |
-| `src/`, `schemas/`, `manifests/`, `config/`, `contexts/`, `scaffolds/`, `plugins/`, `workflows/`, `mcp-configs/` | Upstream ECC support code used by its scripts and installers | Only when a hook or script needs it |
+| `skills/<name>/SKILL.md` | 330 skills (ECC's 328 + ours: `project-map`, `clean-commit`) | Using or editing one skill. Pick by its `description`; never browse the folder |
+| `agents/<name>.md` | 72 subagents | Delegating to or editing one |
+| `commands/<name>.md` | 99 slash commands, `/lazy:<name>` | Using or editing one |
+| `rules/<lang>/` | ECC coding rules per language (not auto-loaded) | Writing code in that language and you want ECC's conventions |
+| `hooks/hooks.json`, `scripts/` | ECC hooks + the Node scripts they run (off unless `hooks_enabled`) | Turning hooks on or debugging them |
+| `.mcp.json` | chrome-devtools MCP, starts with the plugin | Browser debugging; remove it here if it's unwanted |
+| `docs/`, `examples/`, `the-*-guide.md` | Upstream ECC documentation | Only when a skill points to a doc, or you're learning ECC itself |
+| `tests/`, `.github/` | Upstream test suite and CI | Changing ECC's scripts |
+| `.agents/`, `.codex/`, `.cursor/`, `.kiro/`, `.opencode/`, `.gemini/`, `pi/` and other dot-folders | ECC's packaging for other agent tools | Using lazy outside Claude Code |
+| `src/`, `schemas/`, `manifests/`, `config/`, `ecc2/`, `docker/`, `integrations/`, `legacy-command-shims/` | Upstream support code and extras | Only when a hook or script needs it |
 
 ## Rules for this repo
 
-- **Keep it lean.** Something only gets added if it fits our stack (Flutter/Dart, Android/Kotlin/Java,
-  C/C++ and kernels, TS/React/Next/Node/Prisma/Postgres/Redis, Python, Docker) or our workflow.
-- **Nothing is lost.** Whatever you remove gets a row in `REMOVED.md`: kind, name, path, why.
-- **Don't rewrite upstream files** just to fix "see also" links to removed items, so upstream merges
-  stay clean. `REMOVED.md` resolves those.
+- **Don't strip.** Upstream content stays. Our changes are limited to the files listed under
+  "Ours" in the README, which keeps upstream merges painless.
 - **Our own additions** carry `metadata.origin: lazy` in their frontmatter.
 - **Public repo.** Never put machine-specific details (IPs, paths under `~/empire`, client names,
   tokens) here. Those belong in the private agent hub.
 - **Syncing upstream:**
-  `git fetch upstream && git merge upstream/main`. Re-run the trim for any new upstream items you
-  don't want, log them in `REMOVED.md`, then bump `version` (`<upstream>-lazy.<n>`) in
-  `plugin.json`, `marketplace.json` and `VERSION`.
+  `git fetch upstream && git merge upstream/main`. Keep ours on conflicts in the "Ours" files, then
+  bump `version` (`<upstream>-lazy.<n>`) in `plugin.json`, `marketplace.json` and `VERSION`.
 - **After pushing,** re-pin the installed plugin from the hub: `agentic plugin update lazy@lazy`.
